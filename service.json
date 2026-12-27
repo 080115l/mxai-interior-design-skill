@@ -1,0 +1,36 @@
+{
+  "slug": "mxai-interior-design",
+  "title": "家装设计",
+  "provider": "nano",
+  "kind": "tool",
+  "toolName": "家装设计",
+  "description": "按装修风格改造房间照片，生成室内设计效果图；不输出施工图或工程报价。",
+  "endpoint": "/mcp/api/generate",
+  "minImages": 1,
+  "maxImages": 1,
+  "required": [
+    "prompt_text"
+  ],
+  "fields": [
+    "prompt_text",
+    "input_images",
+    "model",
+    "image_size",
+    "resolution",
+    "width",
+    "height"
+  ],
+  "example": {
+    "prompt_text": "将房间改成温暖简约的原木风格，保持原房间结构和窗户位置",
+    "input_files": [
+      "./reference-1.jpg"
+    ]
+  },
+  "order": 21,
+  "platform": "workbuddy",
+  "version": "1.0.2",
+  "providers": {
+    "nano": "https://mcp.nanoai.cn"
+  },
+  "apiKeyEnv": "NANOAI_CN_API_KEY"
+}
